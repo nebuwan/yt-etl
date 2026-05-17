@@ -116,3 +116,9 @@ git push -u origin main
 ```
 
 **Why:** Pushes your local `main` branch to GitHub and sets it as the default upstream. The `-u` flag means future `git push` and `git pull` commands will automatically know to use `origin main` — you won't need to specify it every time.
+
+---
+
+## Reference
+
+- [Git & UV Cheat Sheet](docs/cheatsheet.md) — quick reference for both tools with a combined mental model
